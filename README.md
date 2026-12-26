@@ -1,34 +1,34 @@
-## 基于Java+Springboot的房屋租赁管理系统(源代码+数据库+9000字文档)121
+## Java + Spring Boot 기반 주택 임대 관리 시스템 (소스코드 + 데이터베이스 + 9000자 문서) 121
 
-## 一、系统介绍
-本项目还有ssm版本，分为用户、房东、管理员三种角色
+## 1. 시스템 소개
+이 프로젝트에는 SSM 버전도 있으며, 사용자·임대인(집주인)·관리자 세 가지 역할로 구분됩니다.
 
-### 1、用户：
-- 注册、登录、房源列表、房源详情、发布租房信息、求租列表、我的求租、我要租房、我想留言、我的留言板、密码修改、个人信息、房东申请
+### 1) 사용자:
+- 회원가입, 로그인, 매물 목록, 매물 상세, 임대 정보 등록, 구하기 목록, 내 구하기, 임대 신청, 메시지 작성, 내 메시지함, 비밀번호 변경, 개인정보, 임대인 신청
 
-### 2、房东：
-- 拥有用户所有功能、发布房源、我的房源
+### 2) 임대인(집주인):
+- 사용자의 모든 기능, 매물 등록, 내 매물
 
-### 3、管理员：
-- 用户管理、求租管理、房屋管理、留言管理、房东申请管理、我的房源列表、房源发布、我的求租、我的留言板、数据统计、个人资料、密码修改
+### 3) 관리자:
+- 사용자 관리, 구하기 관리, 매물 관리, 메시지 관리, 임대인 신청 관리, 내 매물 목록, 매물 등록, 내 구하기, 내 메시지함, 데이터 통계, 개인정보, 비밀번호 변경
 
-### 论文截图
+### 논문 스크린샷
 ![contents](./picture/picture1.png)
 
-## 二、所用技术
+## 2. 사용 기술
 
-后端技术栈：Springboot、mybatis、Mysql、Maven
+백엔드 기술 스택: Spring Boot, MyBatis, MySQL, Maven
 
-前端技术栈：jsp、ajax
+프론트엔드 기술 스택: JSP, AJAX
 
-## 三、环境介绍
+## 3. 환경 소개
 
-基础环境 :IDEA/eclipse, JDK1.8, Mysql5.7及以上, Maven3.6
+기본 환경: IDEA/Eclipse, JDK 1.8, MySQL 5.7 이상, Maven 3.6
 
-所有项目以及源代码本人均调试运行无问题 可支持远程调试运行
+모든 프로젝트와 소스코드는 직접 디버깅 및 실행하여 문제없음을 확인했으며, 원격 디버깅 실행도 지원합니다.
 
-## 四、页面截图
-### 1、用户：
+## 4. 페이지 스크린샷
+### 1) 사용자:
 ![contents](./picture/picture2.png)
 ![contents](./picture/picture3.png)
 ![contents](./picture/picture4.png)
@@ -47,10 +47,10 @@
 ![contents](./picture/picture18.png)
 ![contents](./picture/picture19.png)
 ![contents](./picture/picture20.png)
-### 2、商家：
+### 2) 임대인(호스트):
 ![contents](./picture/picture12.png)
 
-### 3、管理员：
+### 3) 관리자:
 ![contents](./picture/picture21.png)
 ![contents](./picture/picture22.png)
 ![contents](./picture/picture23.png)
@@ -59,18 +59,18 @@
 ![contents](./picture/picture26.png)
 
 
-## 五、浏览地址
+## 5. 접속 주소
 
-登录地址：http://localhost:9999/main/toIndex
+로그인 주소: http://localhost:9999/main/toIndex
 
-管理员账号密码：admin/admin
+관리자 계정/비밀번호: admin/admin
 
-房东账号密码：123456/123456
+임대인 계정/비밀번호: 123456/123456
 
-用户账号密码：123132/123456
+사용자 계정/비밀번호: 123132/123456
 
-## 六、部署教程
-1. 使用Navicat或者其它工具，在mysql中创建对应名称的数据库，并执行项目的sql文件
-2. 使用IDEA/Eclipse导入love-Home-Rent项目，若为maven项目请选择maven，等待依赖下载完成
-3. 修改application.yml里面的数据库配置,启动后端项目
+## 6. 배포 방법
+1. Navicat 또는 기타 도구를 사용하여 MySQL에 해당 이름의 데이터베이스를 생성하고, 프로젝트의 SQL 파일을 실행합니다.
+2. IDEA/Eclipse로 love-Home-Rent 프로젝트를 가져오고, Maven 프로젝트라면 Maven을 선택한 뒤 의존성 다운로드가 완료될 때까지 기다립니다.
+3. application.yml의 데이터베이스 설정을 수정하고 백엔드 프로젝트를 실행합니다.
 
